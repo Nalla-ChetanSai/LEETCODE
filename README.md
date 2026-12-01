@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0137-single-number-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
+| [0217-contains-duplicate](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0228-summary-ranges) |
 | [0283-move-zeroes](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0485-max-consecutive-ones) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0075-sort-colors) |
+| [0217-contains-duplicate](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0217-contains-duplicate) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -108,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0013-roman-to-integer) |
+| [0217-contains-duplicate](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0387-first-unique-character-in-a-string](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0904-fruit-into-baskets) |
