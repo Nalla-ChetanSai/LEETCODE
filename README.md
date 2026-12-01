@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0228-summary-ranges](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0228-summary-ranges) |
+| [0283-move-zeroes](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0075-sort-colors) |
+| [0283-move-zeroes](https://github.com/Nalla-ChetanSai/LEETCODE/tree/master/0283-move-zeroes) |
 ## Sorting
 |  |
 | ------- |
